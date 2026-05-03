@@ -1,0 +1,144 @@
+body {
+  background-color: var(--gray-600);
+}
+
+.intro {
+  height: 750px;
+  background: url(../assets/Background_Intro.png) center/cover no-repeat;
+  text-align: center;
+  color: var(--gray-200);
+}
+
+.intro .avatar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 120px;
+}
+
+.intro p {
+  padding-top: 50px;
+}
+
+.intro p span {
+  color: var(--red);
+}
+
+.intro .intro-text {
+  padding-block: 20px 80px;
+  display: block;
+  margin-inline: auto;
+  max-width: 720px;
+  font: var(--text-sm);
+  color: var(--gray-300);
+}
+
+.intro .intro-icons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.intro .intro-icon {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  padding: 18px 20px;
+  border-radius: 20px;
+  min-width: 100px;
+  transition:
+    transform 0.28s ease,
+    box-shadow 0.28s ease,
+    filter 0.28s ease;
+  cursor: pointer;
+}
+
+.intro .intro-vector {
+  display: flex;
+  justify-content: center;
+  margin-top: 94px;
+}
+
+.intro .intro-vector img {
+  max-width: 32px;
+  width: 100%;
+  height: auto;
+}
+
+.intro .intro-icon:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 35px rgba(0, 0, 0, 0.22);
+  filter: brightness(1.08);
+}
+
+.intro .intro-icon img {
+  width: 42px;
+  height: auto;
+  transition: transform 0.28s ease;
+}
+
+.intro .intro-icon:hover img {
+  transform: rotate(12deg) scale(1.05);
+}
+
+.intro .intro-icon span {
+  font: var(--text-sm);
+  color: currentColor;
+  text-align: center;
+}
+
+.intro .intro-icon--github {
+  background: #24292f;
+}
+
+.intro .intro-icon--html {
+  background: #e34f26;
+}
+
+.intro .intro-icon--css {
+  background: #1572b6;
+}
+
+.intro .intro-icon--js,
+.intro .intro-icon--react {
+  color: #000;
+}
+
+.intro .intro-icon--js {
+  background: #f7df1e;
+}
+
+.intro .intro-icon--react {
+  background: #61dafb;
+}
+
+.intro .intro-icon--node {
+  background: #3c873a;
+}
+
+.intro .intro-icon--github:hover {
+  background: #2f343c;
+}
+
+.intro .intro-icon--html:hover {
+  background: #b73e1c;
+}
+
+.intro .intro-icon--css:hover {
+  background: #17598b;
+}
+
+.intro .intro-icon--js:hover {
+  background: #c8b014;
+}
+
+.intro .intro-icon--react:hover {
+  background: #5ab4cb;
+}
+
+.intro .intro-icon--node:hover {
+  background: #307030;
+}
