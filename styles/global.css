@@ -34,9 +34,8 @@ body {
 }
 
 .container {
-  max-width: 1366px;
+  max-width: 1526px;
   margin-inline: auto;
-  margin-block: auto;
 }
 
 img {

@@ -2,6 +2,10 @@ body {
   background-color: var(--gray-600);
 }
 
+.container {
+  background-color: var(--gray-500);
+}
+
 .intro {
   height: 750px;
   background: url(../assets/Background_Intro.png) center/cover no-repeat;
@@ -176,7 +180,6 @@ body {
 .cards {
   gap: 24px;
   margin-bottom: 144px;
-
   img {
     width: 306px;
     display: flex;
@@ -276,4 +279,48 @@ body {
   background-color: #212329;
   transform: scale(1.045);
   transition: transform 0.28s ease;
+}
+
+.services {
+  padding-top: 88px;
+  padding-bottom: 120px;
+  background-color: var(--gray-600);
+  span {
+    display: flex;
+    justify-content: center;
+    font: var(--subtitle);
+    color: var(--red);
+  }
+
+  h2 {
+    text-align: center;
+    padding-bottom: 8px;
+  }
+
+  h3 {
+    padding: 20px 0 8px;
+  }
+}
+
+.cards2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+}
+
+.services-card1 {
+  margin-top: 56px;
+  width: 280px;
+  height: 150px;
+  border: 2px solid var(--gray-400);
+  padding: 20px;
+  border-radius: 12px;
+  font: var(--text-sm);
+}
+
+.contacts {
+  background: url(../assets/Background_Contacts.png) center/cover no-repeat;
+  height: 787px;
+  margin-top: 128px;
 }
