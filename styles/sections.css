@@ -73,7 +73,7 @@ body {
 }
 
 .intro .intro-icon:hover {
-  transform: translateY(-8px);
+  transform: translateY(-8px) scale(1.05);
   box-shadow: 0 20px 35px rgba(0, 0, 0, 0.22);
   filter: brightness(1.08);
 }
@@ -97,54 +97,51 @@ body {
 .intro .intro-icon--github {
   background: #24292f;
 }
-
 .intro .intro-icon--html {
-  background: #e34f26;
+  background: #e34c26;
 }
-
 .intro .intro-icon--css {
   background: #1572b6;
 }
-
-.intro .intro-icon--js,
-.intro .intro-icon--react {
-  color: #000;
-}
-
 .intro .intro-icon--js {
   background: #f7df1e;
+  color: #000;
 }
-
 .intro .intro-icon--react {
   background: #61dafb;
+  color: #000;
 }
-
 .intro .intro-icon--node {
   background: #3c873a;
 }
 
+.intro .intro-icon:hover {
+  background-color: inherit;
+}
 .intro .intro-icon--github:hover {
   background: #2f343c;
 }
-
 .intro .intro-icon--html:hover {
   background: #b73e1c;
 }
-
 .intro .intro-icon--css:hover {
   background: #17598b;
 }
-
 .intro .intro-icon--js:hover {
   background: #c8b014;
 }
-
 .intro .intro-icon--react:hover {
   background: #5ab4cb;
 }
-
 .intro .intro-icon--node:hover {
   background: #307030;
+}
+.intro .intro-icon:hover span {
+  color: #fff;
+}
+.intro .intro-icon--js:hover span,
+.intro .intro-icon--react:hover span {
+  color: #000;
 }
 
 .projects span {
@@ -164,12 +161,13 @@ body {
 
 .cards {
   display: grid;
-  grid-template-columns: 330px 330px 330px;
+  grid-template-columns: repeat(3, 330px);
   margin-top: 56px;
   justify-items: center;
   justify-content: center;
   gap: 24px;
   position: relative;
+  margin-bottom: 144px;
 }
 
 .imagem1 {
@@ -177,129 +175,75 @@ body {
   width: 306px;
 }
 
-.cards {
-  gap: 24px;
-  margin-bottom: 144px;
-  img {
-    width: 306px;
-    display: flex;
-    justify-self: center;
-    border-radius: 8px;
-    margin-top: 12px;
-  }
-
-  h3 {
-    font: var(--title-sm);
-    padding-top: 24px;
-    padding-left: 16px;
-  }
-
-  p {
-    font: var(--text-sm);
-    padding-top: 8px;
-    padding-left: 16px;
-  }
+.cards img {
+  width: 306px;
+  display: block;
+  justify-self: center;
+  border-radius: 8px;
+  margin-top: 12px;
 }
 
-.card1 {
-  background-color: var(--gray-400);
-  width: 330px;
-  height: 280px;
-  border-radius: 12px;
+.cards h3 {
+  font: var(--title-sm);
+  padding-top: 24px;
+  padding-left: 16px;
 }
 
-.card1:hover {
-  background-color: #212329;
-  transform: scale(1.045);
-  transition: transform 0.28s ease;
+.cards p {
+  font: var(--text-sm);
+  padding-top: 8px;
+  padding-left: 16px;
 }
 
-.card2 {
-  background-color: var(--gray-400);
-  width: 330px;
-  height: 280px;
-  border-radius: 12px;
-}
-
-.card2:hover {
-  background-color: #212329;
-  transform: scale(1.045);
-  transition: transform 0.28s ease;
-}
-
-.card3 {
-  background-color: var(--gray-400);
-  width: 330px;
-  height: 280px;
-  border-radius: 12px;
-}
-
-.card3:hover {
-  background-color: #212329;
-  transform: scale(1.045);
-  transition: transform 0.28s ease;
-}
-
-.card4 {
-  background-color: var(--gray-400);
-  width: 330px;
-  height: 280px;
-  border-radius: 12px;
-}
-
-.card4:hover {
-  background-color: #212329;
-  transform: scale(1.045);
-  transition: transform 0.28s ease;
-}
-
-.card5 {
-  background-color: var(--gray-400);
-  width: 330px;
-  height: 280px;
-  position: relative;
-  border-radius: 12px;
-}
-
-.card5:hover {
-  background-color: #212329;
-  transform: scale(1.045);
-  transition: transform 0.28s ease;
-}
-
+.card1,
+.card2,
+.card3,
+.card4,
+.card5,
 .card6 {
   background-color: var(--gray-400);
   width: 330px;
   height: 280px;
-  position: relative;
   border-radius: 12px;
+  transition:
+    background-color 0.28s ease,
+    transform 0.28s ease,
+    box-shadow 0.28s ease;
 }
 
+.card1:hover,
+.card2:hover,
+.card3:hover,
+.card4:hover,
+.card5:hover,
 .card6:hover {
   background-color: #212329;
-  transform: scale(1.045);
-  transition: transform 0.28s ease;
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.22);
+}
+
+.card5,
+.card6 {
+  position: relative;
 }
 
 .services {
   padding-top: 88px;
   padding-bottom: 120px;
   background-color: var(--gray-600);
-  span {
-    display: flex;
-    justify-content: center;
-    font: var(--subtitle);
-    color: var(--red);
-  }
-
-  h2 {
-    text-align: center;
-    padding-bottom: 8px;
-  }
-
-  h3 {
-    padding: 20px 0 8px;
-  }
+}
+.services span {
+  display: flex;
+  justify-content: center;
+  font: var(--subtitle);
+  color: var(--red);
+}
+.services h2 {
+  text-align: center;
+  padding-bottom: 8px;
+}
+.services h3 {
+  padding: 20px 0 8px;
 }
 
 .cards2 {
@@ -317,6 +261,15 @@ body {
   padding: 20px;
   border-radius: 12px;
   font: var(--text-sm);
+  transition:
+    transform 0.28s ease,
+    border-color 0.28s ease,
+    box-shadow 0.28s ease;
+}
+.services-card1:hover {
+  transform: translateY(-6px);
+  border-color: var(--blue);
+  box-shadow: 0 18px 30px rgba(0, 0, 0, 0.18);
 }
 
 .contacts {
@@ -324,51 +277,56 @@ body {
   height: 787px;
   margin-top: 128px;
   text-align: center;
-
-  .card-contacts {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 16px;
-  }
-
-  span {
-    font: var(--subtitle);
-    color: var(--purple);
-    padding-bottom: 8px;
-  }
-
-  h2 {
-  }
-
-  p {
-    padding: 0px 0 48px;
-  }
-
-  .card-cont-1 {
-    cursor: pointer;
-    justify-content: space-between;
-    padding: 20px;
-    width: 400px;
-    height: 68px;
-    border-radius: 8px;
-    background-color: var(--gray-400);
-    display: flex;
-    flex-direction: row;
-    img {
-      width: 28px;
-      height: 28px;
-    }
-
-    a {
-      display: flex;
-      align-items: center;
-      font: var(--text-md);
-    }
-
-    .arrow {
-      width: 20px;
-      height: 20px;
-    }
-  }
+}
+.contacts .card-contacts {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+.contacts span {
+  font: var(--subtitle);
+  color: var(--purple);
+  padding-bottom: 8px;
+}
+.contacts p {
+  padding: 0 0 48px;
+}
+.contacts .card-cont-1 {
+  cursor: pointer;
+  justify-content: space-between;
+  padding: 20px;
+  width: 400px;
+  height: 68px;
+  border-radius: 8px;
+  background-color: var(--gray-400);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  transition:
+    transform 0.28s ease,
+    background-color 0.28s ease,
+    box-shadow 0.28s ease;
+}
+.contacts .card-cont-1 img {
+  width: 28px;
+  height: 28px;
+}
+.contacts .card-cont-1 a {
+  display: flex;
+  align-items: center;
+  font: var(--text-md);
+  color: inherit;
+}
+.contacts .card-cont-1 .arrow {
+  width: 20px;
+  height: 20px;
+}
+.contacts .card-cont-1:hover {
+  background-color: #464952;
+  transform: translateY(-4px);
+  box-shadow: 0 18px 28px rgba(0, 0, 0, 0.18);
+}
+.contacts .card-cont-1:hover a {
+  color: var(--blue);
 }
