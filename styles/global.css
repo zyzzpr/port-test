@@ -36,6 +36,7 @@ body {
 .container {
   max-width: 1526px;
   margin-inline: auto;
+  margin-block: 100px;
 }
 
 img {
@@ -52,4 +53,9 @@ h2 {
 
 h3 {
   font: var(--title-sm);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
 }
